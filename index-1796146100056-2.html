@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>نوبت تعویض پلاک تربت‌جام</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Tahoma,sans-serif;color:#4A2E3B;line-height:1.8;font-size:20px;background-color:#FFF3F6;background-image:radial-gradient(#F9CBD8 1.6px,transparent 1.7px);background-size:22px 22px}
+.wrap{max-width:540px;margin:0 auto;padding:14px 14px 40px}
+.paper{background:#FFFEFA;border:2px solid #F2AEBF;border-radius:20px;box-shadow:0 10px 30px #d6336c2e;overflow:hidden}
+.head{display:flex;gap:12px;align-items:center;padding:16px 16px 12px;border-bottom:2px dashed #E4D2AE}
+.head h1{margin:0;font-size:22px;line-height:1.4;color:#A61E4D}
+.head p{margin:2px 0 0;font-size:14px;color:#B0718A}
+.head{background:linear-gradient(135deg,#FFF0F4 0%,#FFE0E9 60%,#FFD0DE 100%)}
+.avatar{width:76px;height:76px;flex:none;border-radius:50%;background:#fff;border:3px solid #fff;box-shadow:0 0 0 3px #FF8FAB,0 6px 14px #d6336c44;overflow:hidden}
+.avatar svg{width:100%;height:100%;display:block;border-radius:50%}
+.warnline{height:10px;background:repeating-linear-gradient(-45deg,#111 0 14px,#FFC107 14px 28px)}
+.warnwrap{display:flex;justify-content:center;margin:12px auto 0}
+.warnbtn{display:inline-block;background:#D90429;border:2px solid #8F0018;border-radius:999px;padding:6px 18px;font-size:15px;font-weight:900;color:#fff;cursor:pointer;text-align:center;box-shadow:0 0 0 3px #FFD6DC,0 4px 12px #d9042955;animation:shake 1.4s infinite}
+@keyframes shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-3px) rotate(-1deg)}30%{transform:translateX(3px) rotate(1deg)}45%{transform:translateX(-2px)}60%{transform:translateX(2px)}75%{transform:translateX(0)}}
+.sec{padding:14px 16px;border-bottom:2px dashed #F5C2D1}
+.sec:last-child{border-bottom:0}
+.sec h2{margin:0 0 10px;font-size:20px}
+.sec h2 .n{display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border:2.5px solid #A61E4D;color:#A61E4D;background:#FFF0F4;border-radius:50%;margin-left:8px;font-size:17px}
+.vrow{display:flex;gap:8px}
+.vrow button{flex:1;border:2.5px solid #E4D2AE;background:#fff;border-radius:16px;padding:10px 4px;font-size:18px;font-weight:900;color:#3E2F23;cursor:pointer}
+.vrow button small{display:block;font-size:12px;color:#8A7A64;font-weight:400}
+.vrow button.on{border-color:#E64980;background:#FFF0F4;box-shadow:0 0 0 3px #ffd6e2}
+.vrow .e{font-size:32px;display:block}
+label{display:block;font-weight:700;margin:12px 0 6px;font-size:19px}
+input,select{width:100%;font-size:21px;padding:12px;border-radius:12px;border:2px solid #D9C49A;background:#fff;color:#111}
+input:focus,select:focus{outline:3px solid #FFC2D4;border-color:#E64980}
+.plate{direction:ltr;display:flex;background:#fff;border:3px solid #111;border-radius:10px;overflow:hidden;max-width:410px;margin:10px auto}
+.plate .f{background:#2456C8;color:#fff;font-size:10px;min-width:54px;padding:8px 4px;text-align:center;line-height:1.4}
+.plate .m{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:29px}
+.plate .ir{background:#EFEFEF;border-left:3px solid #111;min-width:66px;text-align:center;font-size:13px;font-weight:900;padding:6px}
+.plate .ir b{display:block;font-size:24px}
+.pin{direction:ltr;display:flex;gap:7px}
+.pin input,.pin select{text-align:center;font-weight:900;padding:11px 4px;font-size:21px}
+.moto{width:205px;margin:8px auto;background:#fff;border:3px solid #111;border-radius:12px;text-align:center;overflow:hidden}
+.moto .t{background:#2456C8;color:#fff;font-size:12px;padding:4px;font-weight:700}
+.moto .a{font-size:30px;font-weight:900;letter-spacing:5px;direction:ltr;padding:7px 4px 1px}
+.moto .l{height:3px;background:#111;margin:0 12px}
+.moto .b{font-size:28px;font-weight:900;letter-spacing:3px;direction:ltr;padding:5px 4px 7px}
+.big{width:100%;font-size:21px;font-weight:900;padding:14px;border-radius:14px;border:0;cursor:pointer;margin-top:12px}
+.go{background:linear-gradient(135deg,#E64980,#C2255C);color:#fff}
+.copy{background:#FFD43B;color:#222}
+.green{background:#2B8A3E;color:#fff}
+.ghost{background:#fff;border:2px solid #D9C49A;color:#3E2F23}
+.pay{background:#FFF8E1;border:2px solid #E67700;border-radius:14px;padding:12px;margin-top:10px;text-align:center}
+.pay .num{direction:ltr;font-size:25px;font-weight:900;background:#111;color:#FFE45E;border-radius:10px;padding:10px;margin:8px 0;cursor:pointer;letter-spacing:1px}
+.rasmi{background:#fff;border:2px solid #2B8A3E;border-radius:12px;padding:12px;font-size:18px;line-height:2;white-space:pre-wrap;user-select:text;-webkit-user-select:text}
+.seal{border:2.5px solid #C2255C;color:#C2255C;border-radius:12px;text-align:center;font-weight:900;transform:rotate(-3deg);margin:12px auto;padding:8px;max-width:230px;background:#FFF5EB}
+.how{background:#F1F8E9;border:1.5px solid #2B8A3E;border-radius:12px;padding:10px;font-size:16px;margin-top:10px}
+.addr{font-size:15px;color:#6B5D4A;text-align:center;padding:12px 16px 16px}
+.addr a{color:#C2255C;font-weight:900}
+.addr a.telbig{color:#fff}
+.telbig{display:inline-block;margin-top:6px;font-size:24px;font-weight:900;color:#fff;background:linear-gradient(135deg,#E64980,#A61E4D);border-radius:999px;padding:6px 18px;text-decoration:none}
+.telbig span{direction:ltr;unicode-bidi:embed}
+.ov{position:fixed;inset:0;background:rgba(30,20,10,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:18px}
+.box{background:#FFFEFA;border-radius:18px;border:3px solid #B25E09;max-width:480px;width:100%;padding:18px;font-size:17px;line-height:2;max-height:85vh;overflow:auto}
+.box h3{margin:0 0 8px;font-size:19px}
+.hidden{display:none!important}
+#toast{position:fixed;bottom:22px;right:50%;transform:translateX(50%);background:#222;color:#fff;padding:10px 20px;border-radius:999px;display:none;font-size:16px;z-index:99}
+.copyhelper{position:fixed;top:-9999px;opacity:0}
+a.rub{direction:ltr;display:inline-block;font-size:22px;font-weight:900}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="paper">
+<div class="warnline"></div>
+<div class="head">
+<div class="avatar"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3EC"/><stop offset=".55" stop-color="#FFB3C7"/><stop offset="1" stop-color="#FF8FAB"/></linearGradient></defs>
+<circle cx="50" cy="50" r="50" fill="url(#pg)"/>
+<ellipse cx="28" cy="26" rx="13" ry="7" fill="#ffffff" opacity=".85"/>
+<ellipse cx="72" cy="20" rx="9" ry="5" fill="#ffffff" opacity=".7"/>
+<path d="M12 78 Q50 66 88 78 L88 100 L12 100 Z" fill="#fff" opacity=".65"/>
+<rect x="10" y="74" width="80" height="9" rx="4" fill="#8A8FA3"/>
+<rect x="10" y="74" width="80" height="3" rx="1.5" fill="#fff" opacity=".5"/>
+<rect x="26" y="42" width="48" height="16" rx="6" fill="#fff" stroke="#A61E4D" stroke-width="2.5"/>
+<rect x="33" y="34" width="34" height="13" rx="6" fill="#BDE0FE" stroke="#A61E4D" stroke-width="2.5"/>
+<line x1="50" y1="34" x2="50" y2="46" stroke="#A61E4D" stroke-width="2"/>
+<circle cx="32" cy="60" r="8" fill="#333"/><circle cx="32" cy="60" r="3" fill="#fff"/>
+<circle cx="68" cy="60" r="8" fill="#333"/><circle cx="68" cy="60" r="3" fill="#fff"/>
+<rect x="42" y="49" width="16" height="8" rx="1.5" fill="#FFD43B" stroke="#333" stroke-width="1"/>
+<text x="50" y="55.5" font-size="5" text-anchor="middle" font-family="Tahoma" fill="#333">پلاک</text>
+<circle cx="80" cy="38" r="2.5" fill="#FFD43B"/><circle cx="20" cy="44" r="2" fill="#fff"/><circle cx="78" cy="58" r="1.8" fill="#fff"/>
+</svg></div>
+<div>
+<h1>نوبت تعویض پلاک تربت‌جام</h1>
+<p>کافی‌نت تعویض پلاک — رزرو ساده نوبت</p>
+</div>
+</div>
+
+<div class="warnwrap"><button class="warnbtn" onclick="openTrust()">⚠️ توجه! قبل از پرداخت بخون</button></div>
+<div class="ov hidden" id="trustOv" onclick="if(event.target===this)closeTrust()">
+<div class="box">
+<h3>⚠️ توجه! اگه با اسکن بارکد اومدی، همین‌جاست</h3>
+بارکد ما یکی روی در کافی‌نت و یکی داخل سالن تعویض پلاک نصبه.<br>
+قبل از پرداخت به پشتیبانی زنگ بزن مطمئن شو، این همون سایت تاییدشده‌ست.<br><br>
+این سایت فقط نوبت رو برات رزرو می‌کنه، چاپ نمی‌ده — بعد رزرو با پشتیبانی هماهنگ کن برای چاپ.<br><br>
+این کار برای وقتیه که سامانه شلوغه یا وکالتت روز آخره و عجله داری، که نوبتت از قبل رزرو باشه.
+<button class="big green" onclick="closeTrust()">خوندم ✅</button>
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="n">۱</span>وسیله‌ات چیه؟</h2>
+<div class="vrow">
+<button class="on" id="cCar" onclick="setV('car')"><span class="e">🚗</span>ماشین<small>سواری</small></button>
+<button id="cMoto" onclick="setV('moto')"><span class="e">🏍️</span>موتور<small>پلاک موتور</small></button>
+<button id="cTr" onclick="setV('tractor')"><span class="e">🚜</span>تراکتور<small>کشاورزی</small></button>
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="n">۲</span>پلاک رو بنویس</h2>
+<div id="carZone">
+<div class="pin">
+<input id="p1" inputmode="numeric" maxlength="2" placeholder="12" style="flex:1">
+<select id="pL" style="flex:1.7"></select>
+<input id="p2" inputmode="numeric" maxlength="3" placeholder="345" style="flex:1.7">
+<input id="pI" inputmode="numeric" maxlength="2" placeholder="73" style="flex:1">
+</div>
+<div class="plate"><div class="f">🇮🇷<br>I.R.<br>IRAN</div><div class="m"><span id="v1">--</span><span id="vL">الف</span><span id="v2">---</span></div><div class="ir">ایران<b id="vI">--</b></div></div>
+</div>
+<div class="hidden" id="motoZone">
+<label>۳ رقم بالا</label>
+<input id="mTop" inputmode="numeric" maxlength="3" placeholder="123">
+<div class="moto"><div class="t">🇮🇷 IRAN • موتور</div><div class="a" id="vT">---</div><div class="l"></div><div class="b" id="vB">-----</div></div>
+<label>۵ رقم پایین</label>
+<input id="mBot" inputmode="numeric" maxlength="5" placeholder="12345">
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="n">۳</span>اسم و شماره</h2>
+<label>اسم و فامیل</label>
+<input id="fname" placeholder="مثلا علی محمدی">
+<label>کد ملی خریدار</label>
+<input id="cm" inputmode="numeric" maxlength="10" placeholder="۱۰ رقم">
+<label>شماره تماس</label>
+<input id="mo" inputmode="tel" maxlength="11" placeholder="09........">
+<label>کدوم ماه؟</label>
+<select id="monthSel"><option value="">انتخاب کن...</option><option>فروردین</option><option>اردیبهشت</option><option>خرداد</option><option>تیر</option><option>مرداد</option><option>شهریور</option><option>مهر</option><option>آبان</option><option>آذر</option><option>دی</option><option>بهمن</option><option>اسفند</option></select>
+<button class="big go" onclick="goPay()">ثبت و دیدن پرداخت ✅</button>
+</div>
+
+<div class="sec hidden" id="paySec">
+<h2><span class="n">۴</span>پرداخت</h2>
+<div class="pay">
+<div>مبلغ: <b>۲۸۹ هزار تومان</b><br>کارت به نام محمدرضا غلامی</div>
+<div class="num" onclick="copyCard()">6219 8614 7855 7993</div>
+<div style="font-size:14px">بزن روش کپی میشه</div>
+</div>
+<div class="rasmi" id="preBox" style="margin-top:10px"></div>
+<button class="big copy" onclick="copyCard()">کپی شماره کارت 📋</button>
+<button class="big green" onclick="goFinal()">پرداخت کردم ✅</button>
+</div>
+
+<div class="sec hidden" id="finSec">
+<h2><span class="n">۵</span>رسیدت</h2>
+<div class="rasmi" id="rasmiBox"></div>
+<button class="big copy" onclick="copyRasmi()">کپی رسید 📋</button>
+<div class="how">
+این رسید + <b>عکس فیش</b> رو بفرست به روبیکا:<br>
+<a class="rub">@Mm1214__Mm1214</a>
+<div style="font-size:14px">روبیکا ← ذره‌بین 🔍 ← بنویس Mm1214__Mm1214</div>
+</div>
+<button class="big ghost" onclick="copyRub()">کپی آیدی روبیکا</button>
+<a href="tel:09200876103" style="text-decoration:none"><button class="big go">📞 زنگ پشتیبانی</button></a>
+<div class="seal">کافی‌نت غلامی<br><span dir="ltr">09200876103</span></div>
+</div>
+
+<div class="addr">
+<b>آدرس کافی‌نت تعویض پلاک</b><br>
+مرکز شماره‌گذاری رهگشا، داخل سالن تعویض پلاک<br>
+🧭 <a href="https://nshn.ir/f6sbQc4NQVP34h">لوکیشن نشان</a><br>
+<a class="telbig" href="tel:09200876103">📞 <span>09200876103</span></a>
+</div>
+
+</div>
+</div>
+<textarea class="copyhelper" id="helper" readonly></textarea>
+<div id="toast"></div>
+<script>
+var V='car',FNO='';
+function $(id){return document.getElementById(id)}
+function faEn(s){s=String(s==null?'':s);s=s.replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)});s=s.replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)});return s}
+function faD(s){s=String(s);return s.replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})}
+function toast(m){var t=$('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2200)}
+function doCopy(txt,msg){function ok(){toast(msg||'کپی شد ✅')}var h=$('helper');h.value=txt;if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(ok,function(){fb()})}else{fb()}function fb(){h.focus();h.select();try{h.setSelectionRange(0,99999)}catch(e){}try{if(document.execCommand('copy')){ok()}else{prompt('کپی کن:',txt)}}catch(e){prompt('کپی کن:',txt)}}}
+function copyCard(){doCopy('6219861478557993','شماره کارت کپی شد ✅')}
+function copyRub(){doCopy('Mm1214__Mm1214','آیدی کپی شد ✅')}
+function copyRasmi(){doCopy(window._plain||$('rasmiBox').innerText,'رسید کپی شد ✅')}
+function openTrust(){$('trustOv').classList.remove('hidden')}
+function closeTrust(){$('trustOv').classList.add('hidden')}
+var LET=['الف','ب','پ','ت','ث','ج','چ','ح','خ','د','ذ','ر','ز','ژ','س','ش','ص','ط','ظ','ع','غ','ف','ق','ک','گ','ل','م','ن','و','ه','ی'];
+(function(){var s=$('pL'),h='';for(var i=0;i<LET.length;i++){h+='<option'+(LET[i]==='الف'?' selected':'')+'>'+LET[i]+'</option>'}s.innerHTML=h})();
+function upd(){if(V==='moto'){$('vT').textContent=faEn($('mTop').value.trim())||'---';$('vB').textContent=faEn($('mBot').value.trim())||'-----';return}
+$('v1').textContent=faEn($('p1').value)||'--';$('vL').textContent=$('pL').value||'ـ';$('v2').textContent=faEn($('p2').value)||'---';$('vI').textContent=faEn($('pI').value)||'--'}
+['p1','p2','pI'].forEach(function(id){$(id).addEventListener('input',upd)});$('pL').addEventListener('change',upd);$('mTop').addEventListener('input',upd);$('mBot').addEventListener('input',upd);upd();
+function setV(v){V=v;$('cCar').className=v==='car'?'on':'';$('cMoto').className=v==='moto'?'on':'';$('cTr').className=v==='tractor'?'on':'';var isM=(v==='moto');$('carZone').classList.toggle('hidden',isM);$('motoZone').classList.toggle('hidden',!isM);upd()}
+function plateStr(){if(V==='moto'){return 'موتور '+faEn($('mTop').value.trim())+'/'+faEn($('mBot').value.trim())}return faEn($('p1').value.trim())+' '+$('pL').value+' '+faEn($('p2').value.trim())+' ایران '+faEn($('pI').value.trim())}
+function vName(){return V==='car'?'ماشین':(V==='moto'?'موتور':'تراکتور')}
+function valid(){var nm=$('fname').value.trim(),cm=faEn($('cm').value.trim()),mo=faEn($('mo').value.trim()),mh=$('monthSel').value;
+if(!nm){toast('اسمتو بنویس');$('fname').focus();return null}
+if(V==='moto'){if(faEn($('mTop').value.trim()).length!==3){toast('بالا ۳ رقم');return null}if(faEn($('mBot').value.trim()).length!==5){toast('پایین ۵ رقم');return null}}
+else{if(!faEn($('p1').value.trim())||!faEn($('p2').value.trim())||!faEn($('pI').value.trim())){toast('پلاک کامل');return null}}
+if(!/^\d{10}$/.test(cm)){toast('کد ملی ۱۰ رقم');return null}
+if(!/^09\d{9}$/.test(mo)){toast('موبایل با 09');return null}
+if(!mh){toast('ماه رو انتخاب کن');return null}
+return {nm:nm,cm:cm,mo:mo,mh:mh}}
+function goPay(){var d=valid();if(!d)return;FNO=String(Math.floor(10000+Math.random()*90000));window._d=d;
+$('preBox').textContent='🔢 '+plateStr()+'\n👤 '+d.nm+' • 📅 '+d.mh+'\n🔖 پیگیری: '+faD(FNO);
+$('paySec').classList.remove('hidden');$('finSec').classList.add('hidden');$('paySec').scrollIntoView({behavior:'smooth'})}
+function goFinal(){var d=window._d||valid();if(!d)return;var now='';try{now=new Intl.DateTimeFormat('fa-IR',{day:'numeric',month:'long'}).format(new Date())}catch(e){}
+var plain='اینجانب '+d.nm+' با شماره پلاک '+plateStr()+' ('+vName()+') درخواست نوبت برای کد ملی '+faD(d.cm)+' دارم.\nماه نوبت درخواستی: '+d.mh+'\nشماره تماس جهت اطلاع‌رسانی: '+faD(d.mo)+'\nشماره پیگیری: '+faD(FNO)+' | ثبت: '+now+'\nمبلغ ۲۸۹ هزار تومان به کارت 6219 8614 7855 7993 (محمدرضا غلامی) واریز شد.';
+window._plain=plain;
+$('rasmiBox').innerHTML='بسمه‌تعالی<br><b>رسید درخواست نوبت تعویض پلاک</b><br>کافی‌نت غلامی — تربت‌جام<hr>اینجانب <b>'+d.nm+'</b> با شماره پلاک <b>'+plateStr()+'</b> ('+vName()+') درخواست نوبت برای کد ملی <b>'+faD(d.cm)+'</b> دارم.<br>📅 ماه نوبت درخواستی: <b>'+d.mh+'</b><br>📱 شماره تماس جهت اطلاع‌رسانی: <b>'+faD(d.mo)+'</b><br>🔖 شماره پیگیری: <b>'+faD(FNO)+'</b><br>💰 مبلغ ۲۸۹ هزار تومان به کارت <b dir="ltr">6219 8614 7855 7993</b> (محمدرضا غلامی) واریز شد.';
+$('finSec').classList.remove('hidden');$('finSec').scrollIntoView({behavior:'smooth'})}
+</script>
+</body>
+</html>
